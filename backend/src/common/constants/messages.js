@@ -1,0 +1,18 @@
+export const MESSAGES = {
+  REGISTER_SUCCESS: "Registration successful",
+  LOGIN_SUCCESS: "Login successful",
+  PROFILE_FETCHED: "Profile fetched successfully",
+  CATEGORIES_FETCHED: "Categories fetched successfully",
+  PRODUCT_CREATED: "Product created successfully",
+  PRODUCTS_FETCHED: "Products fetched successfully",
+  PRODUCT_DELETED: "Product deleted successfully",
+  PRODUCT_NOT_FOUND: "Product not found",
+  PRODUCT_NAME_EXISTS: "A product with this name already exists",
+  INVALID_CREDENTIALS: "Invalid email or password",
+  EMAIL_EXISTS: "Email is already registered",
+  UNAUTHORIZED: "Unauthorized access",
+  FORBIDDEN: "Forbidden",
+  NOT_FOUND: "Resource not found",
+  VALIDATION_ERROR: "Validation failed",
+  SERVER_ERROR: "Something went wrong, please try again later",
+};
